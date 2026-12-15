@@ -2,8 +2,8 @@
 layout: page
 title: Introdução à Teoria dos Grafos (2026.2)
 permalink: /teaching/2026/grafos/
-last_updated: 2026-09-29 14:26:00 -0300
-update_note: Adicionada a data da 2ª chamada da AP1.
+last_updated: 2026-12-14 21:00:00 -0300
+update_note: Provas AP1, AP2 e AP3 publicadas, com os gabaritos da AP2 e da AP3.
 ---
 
 # Introdução à Teoria dos Grafos (2026.2)
@@ -47,3 +47,9 @@ Local: Bloco 918, 5º andar, sala 01.</p>
 - **AP2**: 03/11/2026 — West, Caps. 3, 4 e 5
 - **AP3**: 15/12/2026 — West, Caps. 6, 7 e 8
 - **AF**: 17/12/2026 — todo o conteúdo do curso (Caps. 1–8)
+<br>
+
+# Provas e gabaritos
+- **AP1**: [prova]({{site.baseurl}}/teaching/2026/grafos/ap1.pdf) · [2ª chamada]({{site.baseurl}}/teaching/2026/grafos/ap1-2chamada.pdf)
+- **AP2**: [prova]({{site.baseurl}}/teaching/2026/grafos/ap2.pdf) · [gabarito]({{site.baseurl}}/teaching/2026/grafos/gabarito-ap2.pdf) · [2ª chamada]({{site.baseurl}}/teaching/2026/grafos/ap2-2chamada.pdf)
+- **AP3**: [prova]({{site.baseurl}}/teaching/2026/grafos/ap3.pdf) · [gabarito]({{site.baseurl}}/teaching/2026/grafos/gabarito-ap3.pdf)
