@@ -2,8 +2,8 @@
 layout: page
 title: Variável Complexa (2026.2)
 permalink: /teaching/2026/complexa/
-last_updated: 2026-09-29 14:26:00 -0300
-update_note: Adicionada a data da 2ª chamada da AP1.
+last_updated: 2026-12-14 21:20:00 -0300
+update_note: Provas AP1, AP2 e AP3 publicadas, com os gabaritos da AP2 e da AP3.
 ---
 
 # Variável Complexa (2026.2)
@@ -42,3 +42,8 @@ Local: Bloco 919, sala 01.</p>
 - **AP2**: 29/10/2026 — Soares, Caps. 4 e 5
 - **AP3**: 10/12/2026 — Soares, Caps. 6 e 7
 - **AF**: 17/12/2026 — todo o conteúdo do curso (Caps. 1–7)
+
+# Provas e gabaritos
+- **AP1**: [prova]({{site.baseurl}}/teaching/2026/complexa/ap1.pdf) · [2ª chamada]({{site.baseurl}}/teaching/2026/complexa/ap1-2chamada.pdf)
+- **AP2**: [prova]({{site.baseurl}}/teaching/2026/complexa/ap2.pdf) · [gabarito]({{site.baseurl}}/teaching/2026/complexa/gabarito-ap2.pdf) · [2ª chamada]({{site.baseurl}}/teaching/2026/complexa/ap2-2chamada.pdf) · [gabarito da 2ª chamada]({{site.baseurl}}/teaching/2026/complexa/gabarito-ap2-2chamada.pdf)
+- **AP3**: [prova]({{site.baseurl}}/teaching/2026/complexa/ap3.pdf) · [gabarito]({{site.baseurl}}/teaching/2026/complexa/gabarito-ap3.pdf) · [gabarito comentado]({{site.baseurl}}/teaching/2026/complexa/gabarito-comentado-ap3.pdf)
