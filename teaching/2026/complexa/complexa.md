@@ -2,8 +2,8 @@
 layout: page
 title: Variável Complexa (2026.2)
 permalink: /teaching/2026/complexa/
-last_updated: 2026-12-14 21:20:00 -0300
-update_note: Provas AP1, AP2 e AP3 publicadas, com os gabaritos da AP2 e da AP3.
+last_updated: 2026-12-14 21:40:00 -0300
+update_note: Publicadas as notas das Aulas 11 a 14; removidas as datas das provas.
 ---
 
 # Variável Complexa (2026.2)
@@ -35,13 +35,10 @@ Local: Bloco 919, sala 01.</p>
 - [Aula 8: continuidade; a derivada complexa e as equações de Cauchy-Riemann]({{site.baseurl}}/teaching/2026/complexa/aula08-a-derivada-complexa-e-cauchy-riemann.pdf)
 - [Aula 9: funções holomorfas]({{site.baseurl}}/teaching/2026/complexa/aula09-funcoes-holomorfas.pdf)
 - [Aula 10: a exponencial; o logaritmo]({{site.baseurl}}/teaching/2026/complexa/aula10-a-exponencial-e-o-logaritmo.pdf)
-
-# Datas das provas
-- **AP1**: 24/09/2026 — Soares, Caps. 1–3
-- **AP1 (2ª chamada)**: 03/10/2026, 8h, sala de seminários do Bloco 914
-- **AP2**: 29/10/2026 — Soares, Caps. 4 e 5
-- **AP3**: 10/12/2026 — Soares, Caps. 6 e 7
-- **AF**: 17/12/2026 — todo o conteúdo do curso (Caps. 1–7)
+- [Aula 11: potências arbitrárias]({{site.baseurl}}/teaching/2026/complexa/aula11-potencias-arbitrarias.pdf)
+- [Aula 12: sequências e séries numéricas]({{site.baseurl}}/teaching/2026/complexa/aula12-sequencias-e-series-numericas.pdf)
+- [Aula 13: séries de potências e o raio de convergência]({{site.baseurl}}/teaching/2026/complexa/aula13-series-de-potencias.pdf)
+- [Aula 14: singularidades, resíduos e cálculo de integrais]({{site.baseurl}}/teaching/2026/complexa/aula14-singularidades-e-residuos.pdf)
 
 # Provas e gabaritos
 - **AP1**: [prova]({{site.baseurl}}/teaching/2026/complexa/ap1.pdf) · [2ª chamada]({{site.baseurl}}/teaching/2026/complexa/ap1-2chamada.pdf)
